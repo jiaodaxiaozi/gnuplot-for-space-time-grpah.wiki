@@ -1,4 +1,5 @@
 **1. Install and run the gnuplot**
+
 gnuplot can be downloaded from the official website: http://gnuplot.info/
  
 After finishing the install of gnuplot, we can search the name of  “gnuplot” on the search box of Windows on the right bottom of your computer and run the gnuplot through command window.
@@ -9,6 +10,7 @@ You can also write gnuplot script files in “.p” format and run the script fi
 (2) Type the command “load ‘time-space.p’”to run the script.
 
 **2. Explanation on the gnuplot code**
+
 #set the scale of x and y axis to 1
 set xtic 1
 set ytic 1
