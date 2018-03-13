@@ -28,7 +28,7 @@ set ytics font "Times New Roman,18"
 set grid
 
 #read data from the .dat files, specifies names for those two lines with points
-# set the size of points and width of the lines
+#set the size of points and width of the lines
 plot "data1.dat" using 1:2 title "Agent1" with linespoints pt 5 ps 2, \
 "data2.dat" using 1:2 title "Agent2" with linespoints pt 7 ps 2
 
