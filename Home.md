@@ -16,7 +16,8 @@ set xtic 1
 set ytic 1
 
 #set the title name of the graph
-set title "Time-space trajectory of two agents" font "Times New Roman,18"
+`set title "Time-space trajectory of two agents" font "Times New Roman,18"`
+
 
 #set the label of x and y axis and their fonts
 set xlabel "Time Stamp" font "Times New Roman,18"
