@@ -6,7 +6,9 @@ After finishing the install of gnuplot, we can search the name of  “gnuplot”
  
 In the command window of gnuplot, you can put into the commands and data to draw all kinds of graphs.
 You can also write gnuplot script files in “.p” format and run the script file through the command window by the following steps:
+
 (1) Change the directory to your current folder using the “ChDir” button.
+
 (2) Type the command “load ‘time-space.p’”to run the script.
 
 **2. Explanation on the gnuplot code**
