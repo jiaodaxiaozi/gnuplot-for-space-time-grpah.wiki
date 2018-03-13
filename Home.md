@@ -16,34 +16,26 @@ set xtic 1
 set ytic 1
 
 #set the title name of the graph
-
 set title "Time-space trajectory of two agents" font "Times New Roman,18"
 
 #set the label of x and y axis and their fonts
-
 set xlabel "Time Stamp" font "Times New Roman,18"
 set ylabel "Cell" font "Times New Roman,18"
 
 #set the fonts of the numbers on the x and y axis
-
 set xtics font "Times New Roman,18"
 set ytics font "Times New Roman,18"
 
 #draw a grid in the diagram
-
 set grid
 
 #read data from the .dat files, specifies names for those two lines with points
-
 #set the size of points and width of the lines
-
 plot "data1.dat" using 1:2 title "Agent1" with linespoints pt 5 ps 2, \
 "data2.dat" using 1:2 title "Agent2" with linespoints pt 7 ps 2
 
 #set the fonts for the legend
-
 set key font "Times New Roman,12"
 
 #set the location of the legend to the top left of the figure
-
 set key left top
